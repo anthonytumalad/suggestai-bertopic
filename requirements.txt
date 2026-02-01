@@ -1,9 +1,16 @@
 fastapi
-uvicorn
+uvicorn[standard]
+
 bertopic
 sentence-transformers
+
+torch
 scikit-learn
 pandas
-torch
+numpy
+scipy
 
-uvicorn app.main:app --reload --host 127.0.0.1 --port 8001
+hdbscan
+umap-learn
+
+ollama
